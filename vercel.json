@@ -1,5 +1,5 @@
 {
-  "buildCommand": "node build.js",
+  "buildCommand": "bun run build",
   "outputDirectory": ".",
   "framework": null
 }

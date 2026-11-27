@@ -4,15 +4,15 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-Plain static HTML personal website for Neil Raman. A small Node build script generates pages from markdown articles and a JavaScript data file. No framework, no client-side bundler, no TypeScript. Only two runtime dependencies: `gray-matter` (markdown frontmatter) and `marked` (markdown → HTML).
+Plain static HTML personal website for Neil Raman. A small build script generates pages from markdown articles and a JavaScript data file. No framework, no client-side bundler, no TypeScript. Package manager is Bun (`bun install`, lockfile `bun.lock`). Only two runtime dependencies: `gray-matter` (markdown frontmatter) and `marked` (markdown → HTML). `js-yaml` stays on the patched 3.15 line via `overrides` because gray-matter 4 still calls `safeLoad`, which js-yaml 4 removed.
 
 The site is intentionally minimalist. Match that style when adding features: prefer vanilla JS, zero new dependencies, and small hand-written CSS over any framework.
 
 ## Commands
 
-- `npm run build` — regenerate `/tools/index.html`, article pages, `sitemap.xml`, `robots.txt`, and `search-index.json`
-- `npm run dev` — run `build`, then start the local dev server
-- `npm run serve` — start the local dev server only (assumes you've already built)
+- `bun run build` — regenerate `/tools/index.html`, article pages, `sitemap.xml`, `robots.txt`, and `search-index.json`
+- `bun run dev` — run `build`, then start the local dev server
+- `bun run serve` — start the local dev server only (assumes you've already built)
 
 No test suite and no linter are configured.
 
@@ -42,7 +42,7 @@ When generating HTML in `build.js`, always run user-controlled strings (tool nam
 
 Single file, ~1800 lines. Exports a top-level `const tools = [...]` array. Each entry is `{ title: string, stack: [{ name, description, url }] }`. Categories are listed alphabetically by `title`. Within each category, tools are alphabetically by `name` (some entries drift — minor, don't aggressively sort unless the user asks).
 
-Adding a tool: find the right category (or add a new category in alphabetical position), add `{ name, description, url }` in alphabetical order. Run `npm run build` to regenerate `/tools/index.html` and the search index.
+Adding a tool: find the right category (or add a new category in alphabetical position), add `{ name, description, url }` in alphabetical order. Run `bun run build` to regenerate `/tools/index.html` and the search index.
 
 ### Articles
 
@@ -85,7 +85,7 @@ Zero-dep Node HTTP server, ~80 lines. Binds to `127.0.0.1` only. Starts at port 
 
 ## Deployment
 
-Deployed to Vercel as a static site. Vercel serves the repo root directly — no build command needed on the platform because `/tools/`, `/{slug}/`, `sitemap.xml`, `robots.txt`, and `search-index.json` are committed to git after running `npm run build` locally. When adding content, run `npm run build` and commit the regenerated files along with your source changes.
+Deployed to Vercel as a static site. Vercel serves the repo root directly — no build command needed on the platform because `/tools/`, `/{slug}/`, `sitemap.xml`, `robots.txt`, and `search-index.json` are committed to git after running `bun run build` locally. When adding content, run `bun run build` and commit the regenerated files along with your source changes. `vercel.json` sets `buildCommand` to `bun run build` if the platform runs a build.
 
 ## Conventions
 
