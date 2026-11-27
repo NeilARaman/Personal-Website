@@ -21,7 +21,7 @@ const tools = [
       {
         name: 'Alpha by a16z speedrun',
         description: "Engineer fellowship",
-        url: 'https://alpha.a16zspeedrun.com/',
+        url: 'https://speedrun.a16z.com/alpha',
       },
       {
         name: 'Databricks AI Accelerator',
@@ -31,7 +31,7 @@ const tools = [
       {
         name: 'Elbow Grease',
         description: "AI accelerator",
-        url: 'https://www.elbowgrease.gutter.cc/',
+        url: 'https://elbowgrease.gutter.cc/',
       },
       {
         name: 'F.inc',
@@ -54,14 +54,14 @@ const tools = [
         url: 'https://greylock.com/edge/',
       },
       {
-        name: 'Neo Accelerator',
-        description: "Founder accelerator",
-        url: 'https://neo.com/accelerator',
+        name: 'Neo Residency',
+        description: "Founder residency",
+        url: 'https://neo.com/residency',
       },
       {
         name: 'ODF (On Deck Fellowship)',
         description: "One-week founder fellowship",
-        url: 'https://www.joinodf.com/',
+        url: 'https://joinodf.com/',
       },
       {
         name: 'Palantir Fellowship',
@@ -96,7 +96,7 @@ const tools = [
       {
         name: 'Z Fellows',
         description: "Founder fellowship",
-        url: 'https://zfellows.com/',
+        url: 'https://www.zfellows.com/',
       },
     ],
   },
@@ -107,7 +107,7 @@ const tools = [
       {
         name: 'Campfire',
         description: "Startup accounting",
-        url: 'https://meetcampfire.com/',
+        url: 'https://campfire.ai/',
       },
       {
         name: 'Fifteenth',
@@ -117,7 +117,7 @@ const tools = [
       {
         name: 'Fondo',
         description: "Startup tax and accounting",
-        url: 'https://www.tryfondo.com/',
+        url: 'https://fondo.com/',
       },
       {
         name: 'Glimpse',
@@ -204,7 +204,7 @@ const tools = [
       {
         name: 'Reve',
         description: "AI image generation",
-        url: 'https://preview.reve.art/',
+        url: 'https://app.reve.com/',
       },
     ],
   },
@@ -230,7 +230,7 @@ const tools = [
       {
         name: 'Lambda',
         description: "GPU cloud for AI",
-        url: 'https://lambda.ai/',
+        url: 'https://lambda.com/',
       },
       {
         name: 'Nebius',
@@ -387,7 +387,7 @@ const tools = [
       {
         name: 'Adaption Labs',
         description: "AI that keeps learning",
-        url: 'https://www.adaptionlabs.ai/',
+        url: 'https://adaptionlabs.ai/',
       },
       {
         name: 'Ai2',
@@ -407,12 +407,12 @@ const tools = [
       {
         name: 'Brainbase',
         description: "AI employee with its own computer",
-        url: 'https://usebrainbase.com/',
+        url: 'https://brainbaselabs.com/',
       },
       {
         name: 'Cognition',
         description: "AI software engineering company",
-        url: 'https://cognition-labs.com/',
+        url: 'https://cognition.com/',
       },
       {
         name: 'doubleAI',
@@ -493,6 +493,11 @@ const tools = [
         name: 'MIRA',
         description: "Playable world model",
         url: 'https://mira-wm.com/',
+      },
+      {
+        name: 'Mosaic',
+        description: "AI product lab",
+        url: 'https://mosaic.so/',
       },
       {
         name: 'Ndea',
@@ -618,12 +623,12 @@ const tools = [
       {
         name: 'Town Assistant',
         description: "AI for email and scheduling",
-        url: 'https://town.com/',
+        url: 'https://www.town.com/',
       },
       {
         name: 'Tsenta',
         description: "Fills out job applications",
-        url: 'https://www.tsenta.com/',
+        url: 'https://tsenta.com/',
       },
     ],
   },
@@ -666,7 +671,7 @@ const tools = [
       {
         name: 'Brex',
         description: "Business finance for startups",
-        url: 'https://brex.com',
+        url: 'https://www.brex.com/',
       },
       {
         name: 'Mercury',
@@ -727,7 +732,7 @@ const tools = [
       {
         name: 'Perceptic',
         description: "AI for drug development",
-        url: 'https://www.perceptic.com/',
+        url: 'https://perceptic.com/',
       },
       {
         name: 'Phylo',
@@ -831,7 +836,7 @@ const tools = [
       {
         name: 'AngelList',
         description: "Startup investing platform",
-        url: 'https://angellist.com',
+        url: 'https://www.angellist.com/',
       },
       {
         name: 'Carta',
@@ -873,7 +878,7 @@ const tools = [
       {
         name: 'Augment Code',
         description: "AI coding platform",
-        url: 'https://augmentcode.com',
+        url: 'https://www.augmentcode.com/',
       },
       {
         name: 'BLACKBOX AI',
@@ -888,7 +893,7 @@ const tools = [
       {
         name: 'Cubic',
         description: "AI code review",
-        url: 'https://www.cubic.dev/home',
+        url: 'https://www.cubic.dev/',
       },
       {
         name: 'Cursor',
@@ -908,12 +913,12 @@ const tools = [
       {
         name: 'Factory',
         description: "AI coding agents",
-        url: 'https://factory.ai/',
+        url: 'https://factory.com/',
       },
       {
         name: 'Morph',
         description: "Applies AI edits to files",
-        url: 'https://morphllm.com/',
+        url: 'https://www.morphllm.com/',
       },
       {
         name: 'OB-1',
@@ -928,17 +933,17 @@ const tools = [
       {
         name: 'OpenHands',
         description: "Open-source coding agent",
-        url: 'https://www.all-hands.dev/',
+        url: 'https://www.openhands.dev/',
       },
       {
         name: 'Orca',
         description: "Runs coding agents in parallel",
-        url: 'https://www.onorca.dev/',
+        url: 'https://orca.dev/',
       },
       {
-        name: 'Superset',
+        name: 'Paradev',
         description: "Editor for parallel coding agents",
-        url: 'https://superset.sh/',
+        url: 'https://paradev.com/',
       },
       {
         name: 'Warp',
@@ -990,7 +995,7 @@ const tools = [
       {
         name: 'HubSpot',
         description: "CRM and marketing",
-        url: 'https://hubspot.com',
+        url: 'https://www.hubspot.com/',
       },
       {
         name: 'Monaco',
@@ -1052,7 +1057,7 @@ const tools = [
       {
         name: 'Conway',
         description: "Finds patterns in data",
-        url: 'https://conway.ai/',
+        url: 'https://www.conway.ai/',
       },
       {
         name: 'Cosmograph',
@@ -1077,12 +1082,12 @@ const tools = [
       {
         name: 'Paradigm',
         description: "Spreadsheet of research agents",
-        url: 'https://www.paradigmai.com/',
+        url: 'https://paradigmai.com/',
       },
       {
         name: 'Riveter',
         description: "Extracts data from the web",
-        url: 'https://riveterhq.com/',
+        url: 'https://www.riveterhq.com/',
       },
     ],
   },
@@ -1216,7 +1221,7 @@ const tools = [
       {
         name: 'Cavalry',
         description: "Motion graphics software",
-        url: 'https://cavalry.scenegroup.co/',
+        url: 'https://cavalry.studio/en/',
       },
       {
         name: 'DesEngs',
@@ -1230,8 +1235,8 @@ const tools = [
       },
       {
         name: 'Flint',
-        description: "Generates landing pages",
-        url: 'https://www.tryflint.com/',
+        description: "Performance marketing",
+        url: 'https://www.flint.com/',
       },
       {
         name: 'Framer',
@@ -1259,9 +1264,9 @@ const tools = [
         url: 'https://paper.design/',
       },
       {
-        name: 'Pencil',
-        description: "Design inside your IDE",
-        url: 'https://www.pencil.dev/',
+        name: 'pen.dev',
+        description: "Agentic design canvas",
+        url: 'https://www.pen.dev/',
       },
       {
         name: 'QuiverAI',
@@ -1337,7 +1342,7 @@ const tools = [
       {
         name: 'CrewAI',
         description: "Multi-agent framework",
-        url: 'https://www.crewai.com/',
+        url: 'https://crewai.com/',
       },
       {
         name: 'Effect',
@@ -1347,7 +1352,7 @@ const tools = [
       {
         name: 'Entire',
         description: "Saves AI coding sessions to git",
-        url: 'https://entire.io/',
+        url: 'https://entire.com/',
       },
       {
         name: 'Feather',
@@ -1402,7 +1407,7 @@ const tools = [
       {
         name: 'Morphik',
         description: "RAG with visual search",
-        url: 'https://morphik.ai/',
+        url: 'https://www.morphik.ai/',
       },
       {
         name: 'Orama',
@@ -1438,11 +1443,6 @@ const tools = [
         name: 'Stripe Projects',
         description: "Provision app services from the terminal",
         url: 'https://projects.dev/',
-      },
-      {
-        name: 'Superflex',
-        description: "Figma to code",
-        url: 'https://www.superflex.ai/',
       },
       {
         name: 'Temporal',
@@ -1589,7 +1589,7 @@ const tools = [
       {
         name: 'Ciridae',
         description: "AI for service businesses",
-        url: 'https://www.ciridae.com/',
+        url: 'https://ciridae.com/',
       },
       {
         name: 'Console',
@@ -1604,7 +1604,7 @@ const tools = [
       {
         name: 'Distyl AI',
         description: "AI for enterprise operations",
-        url: 'https://distyl.ai/',
+        url: 'https://www.distyl.ai/',
       },
       {
         name: 'Dust',
@@ -1649,7 +1649,7 @@ const tools = [
       {
         name: 'Tessera',
         description: "Speeds up ERP modernization",
-        url: 'https://www.tesseralabs.ai/',
+        url: 'https://tesseralabs.ai/',
       },
     ],
   },
@@ -1671,7 +1671,7 @@ const tools = [
       {
         name: 'Luma',
         description: "Event pages",
-        url: 'https://lu.ma',
+        url: 'https://luma.com/',
       },
       {
         name: 'Partiful',
@@ -1717,22 +1717,22 @@ const tools = [
       {
         name: 'Liquid',
         description: "Perpetuals trading",
-        url: 'https://www.tryliquid.xyz/',
+        url: 'https://www.liquid.trade/',
       },
       {
         name: 'Model ML',
         description: "AI for financial modeling",
-        url: 'https://www.modelml.com/',
+        url: 'https://modelml.com/',
       },
       {
         name: 'Monarch Money',
         description: "Personal finance",
-        url: 'https://monarchmoney.com/',
+        url: 'https://www.monarch.com/',
       },
       {
         name: 'Natural',
         description: "Payments for AI agents",
-        url: 'https://www.natural.co/',
+        url: 'https://www.natural.com/',
       },
       {
         name: 'Nevis',
@@ -1767,7 +1767,7 @@ const tools = [
       {
         name: 'Rogo',
         description: "AI for finance teams",
-        url: 'https://rogo.ai/',
+        url: 'https://rogo.com/',
       },
       {
         name: 'USVC',
@@ -1818,9 +1818,9 @@ const tools = [
         url: 'https://www.tryprofound.com/',
       },
       {
-        name: 'Relixir',
+        name: 'Rex',
         description: "Generative engine optimization",
-        url: 'https://relixir.ai/',
+        url: 'https://www.relixir.ai/rex',
       },
     ],
   },
@@ -1985,7 +1985,7 @@ const tools = [
       {
         name: 'Latent Health',
         description: "Prior authorizations in the EHR",
-        url: 'https://latenthealth.com/',
+        url: 'https://www.latenthealth.com/',
       },
       {
         name: 'Leona',
@@ -2198,7 +2198,7 @@ const tools = [
       {
         name: 'YouLearn AI',
         description: "Personalized courses",
-        url: 'https://youlearn.ai',
+        url: 'https://www.youlearn.ai/',
       },
     ],
   },
@@ -2229,7 +2229,7 @@ const tools = [
       {
         name: 'Superpower',
         description: "Biomarker testing",
-        url: 'https://www.superpower.com/',
+        url: 'https://superpower.com/',
       },
       {
         name: 'The Protocole',
@@ -2270,7 +2270,7 @@ const tools = [
       {
         name: 'Superscale AI',
         description: "Marketing automation",
-        url: 'https://www.superscale.ai/',
+        url: 'https://superscale.ai/',
       },
     ],
   },
@@ -2308,11 +2308,6 @@ const tools = [
         name: 'startups.gallery',
         description: "Daily gallery of startups",
         url: 'https://startups.gallery/',
-      },
-      {
-        name: 'Yesterday Media',
-        description: "Interviews with founders",
-        url: 'https://yesterdayy.com/',
       },
     ],
   },
@@ -2360,7 +2355,7 @@ const tools = [
       {
         name: 'foam',
         description: "Finds production errors",
-        url: 'https://sdk.foam.ai/',
+        url: 'https://foam.ai/',
       },
       {
         name: 'incident.io',
@@ -2395,7 +2390,7 @@ const tools = [
       {
         name: 'Respan',
         description: "Tracing for AI agents",
-        url: 'https://respan.ai/',
+        url: 'https://www.respan.ai/',
       },
       {
         name: 'Traversal',
@@ -2403,9 +2398,9 @@ const tools = [
         url: 'https://www.traversal.com/',
       },
       {
-        name: 'Workweave',
+        name: 'Weave',
         description: "Measures engineering output",
-        url: 'https://workweave.dev/',
+        url: 'https://weaveos.com/',
       },
     ],
   },
@@ -2442,12 +2437,7 @@ const tools = [
       {
         name: 'Neurable',
         description: "EEG headphones",
-        url: 'https://neurable.com/',
-      },
-      {
-        name: 'Neuralace',
-        description: "Personal brain interfaces",
-        url: 'https://www.neuralace.co/',
+        url: 'https://www.neurable.com/',
       },
       {
         name: 'Neuralink',
@@ -2457,7 +2447,12 @@ const tools = [
       {
         name: 'Paradromics',
         description: "High-bandwidth brain implants",
-        url: 'https://www.paradromics.com/',
+        url: 'https://paradromics.com/',
+      },
+      {
+        name: 'Sabi',
+        description: "Wearable brain interface",
+        url: 'https://sabi.com/',
       },
       {
         name: 'Synchron',
@@ -2552,11 +2547,6 @@ const tools = [
         url: 'https://qy.co/about/',
       },
       {
-        name: 'Sireesh Ramesh',
-        description: "Works with founders at Thrive",
-        url: 'https://www.sireeshramesh.com/',
-      },
-      {
         name: 'Sonith Sunku',
         description: "Runs Z Fellows",
         url: 'https://sonith.org/',
@@ -2600,7 +2590,7 @@ const tools = [
       {
         name: 'Renaissance Philanthropy',
         description: "Philanthropy organization",
-        url: 'https://renaissancephilanthropy.org/',
+        url: 'https://www.renaissancephilanthropy.org/',
       },
       {
         name: 'SAIR',
@@ -2641,9 +2631,9 @@ const tools = [
     section: 'Library',
     stack: [
       {
-        name: 'iNaval',
+        name: 'Naval',
         description: "Naval Ravikant's site",
-        url: 'https://inav.al/',
+        url: 'https://nav.al/',
       },
       {
         name: 'Startup Principles by Abhay Venkatesh',
@@ -2674,7 +2664,7 @@ const tools = [
       {
         name: 'External Researcher Access Program',
         description: "Research access at Anthropic",
-        url: 'https://support.anthropic.com/en/articles/9125743-what-is-the-external-researcher-access-program',
+        url: 'https://support.claude.com/en/articles/9125743-what-is-the-external-researcher-access-program',
       },
       {
         name: 'Felicis Fellows',
@@ -2782,7 +2772,7 @@ const tools = [
       {
         name: 'Inside the Palantir Mafia',
         description: "Essay on Palantir alumni",
-        url: 'https://alizanarin.substack.com/p/inside-the-palantir-mafia',
+        url: 'https://citytheverb.substack.com/p/inside-the-palantir-mafia',
       },
       {
         name: 'Mythos finds a curl vulnerability',
@@ -2802,7 +2792,7 @@ const tools = [
       {
         name: 'Specs, Not Sprints',
         description: "Essay on replacing sprints",
-        url: 'https://abnormalbuilders.substack.com/p/specs-not-sprints',
+        url: 'https://builders.abnormal.ai/p/specs-not-sprints',
       },
       {
         name: 'The Anduril Thesis',
@@ -2828,7 +2818,7 @@ const tools = [
       {
         name: 'Ashby',
         description: "Recruiting software",
-        url: 'https://ashbyhq.com',
+        url: 'https://www.ashbyhq.com/',
       },
       {
         name: 'Eightfold.ai',
@@ -2889,7 +2879,7 @@ const tools = [
       {
         name: 'Genesis AI',
         description: "General-purpose robots",
-        url: 'https://genesis-ai.company/',
+        url: 'https://www.genesis.ai/',
       },
       {
         name: 'Mind Robotics',
@@ -2919,7 +2909,7 @@ const tools = [
       {
         name: 'Sunday Robotics',
         description: "Home robot",
-        url: 'https://www.sunday.ai/journal/series-b',
+        url: 'https://www.sunday.ai/blog/series-b',
       },
       {
         name: 'Synphony',
@@ -2950,12 +2940,17 @@ const tools = [
       {
         name: 'Artificial Societies',
         description: "Simulates a market",
-        url: 'https://societies.io/',
+        url: 'https://societies.ai/',
+      },
+      {
+        name: 'Begun',
+        description: "Expert network",
+        url: 'https://begun.com/',
       },
       {
         name: 'Cardinal',
         description: "Outbound sales",
-        url: 'https://trycardinal.ai/',
+        url: 'https://www.trycardinal.com/',
       },
       {
         name: 'Caretta',
@@ -2970,17 +2965,12 @@ const tools = [
       {
         name: 'Clay',
         description: "Finds and enriches leads",
-        url: 'https://clay.com/',
+        url: 'https://www.clay.com/',
       },
       {
         name: 'Clodo',
         description: "Search for people",
         url: 'https://clodo.ai/',
-      },
-      {
-        name: 'Ethos',
-        description: "Research on people and companies",
-        url: 'https://agent.askethos.com/',
       },
       {
         name: 'GTM Goose Skills Library',
@@ -3015,12 +3005,12 @@ const tools = [
       {
         name: 'Simile',
         description: "Simulates customer reactions",
-        url: 'https://simile.ai/',
+        url: 'https://www.simile.com/',
       },
       {
         name: 'Sixtyfour',
         description: "Research on people and companies",
-        url: 'https://sixtyfour.ai/',
+        url: 'https://www.sixtyfour.ai/',
       },
     ],
   },
@@ -3031,7 +3021,7 @@ const tools = [
       {
         name: 'AIUC',
         description: "Certifies AI agents",
-        url: 'https://aiuc.com/',
+        url: 'https://www.aiuc.com/',
       },
       {
         name: 'Alice',
@@ -3102,7 +3092,7 @@ const tools = [
       {
         name: 'Event Prospecting',
         description: "Finds leads at conferences",
-        url: 'https://skills.sh/browserbase/skills/event-prospecting',
+        url: 'https://www.skills.sh/browserbase/skills/event-prospecting',
       },
     ],
   },
@@ -3129,11 +3119,6 @@ const tools = [
         name: 'Memories.ai',
         description: "Search inside videos",
         url: 'https://memories.ai/',
-      },
-      {
-        name: 'Mosaic',
-        description: "AI video editing",
-        url: 'https://usemosaic.ai/',
       },
       {
         name: 'Overlap',
@@ -3338,7 +3323,7 @@ const tools = [
         url: 'https://www.youtube.com/watch?v=ABb7uodJRCY',
       },
     ],
-  },
+  }
 ]
 
 export default tools
