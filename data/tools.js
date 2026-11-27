@@ -155,6 +155,11 @@ const tools = [
         description: "Orbital data centers",
         url: 'https://www.cowboyspace.com/',
       },
+      {
+        name: 'Starcloud',
+        description: "Data centers in orbit",
+        url: 'https://www.starcloud.com/',
+      },
     ],
   },
   {
@@ -233,9 +238,19 @@ const tools = [
         url: 'https://lambda.com/',
       },
       {
+        name: 'Modal',
+        description: "Serverless GPU compute",
+        url: 'https://modal.com',
+      },
+      {
         name: 'Nebius',
         description: "GPU cloud for AI",
         url: 'https://nebius.com/',
+      },
+      {
+        name: 'Nscale',
+        description: "AI cloud platform",
+        url: 'https://www.nscale.com/',
       },
       {
         name: 'Prime Intellect',
@@ -294,6 +309,11 @@ const tools = [
         url: 'https://chalk.ai/',
       },
       {
+        name: 'ClickHouse',
+        description: "Analytics database",
+        url: 'https://clickhouse.com/',
+      },
+      {
         name: 'Deeptune',
         description: "Practice environments for agents",
         url: 'https://deeptune.com/',
@@ -307,11 +327,6 @@ const tools = [
         name: 'Epochal',
         description: "Search the web as of a past date",
         url: 'https://epochal.com/',
-      },
-      {
-        name: 'Hermes Agent',
-        description: "Self-hosted autonomous agent",
-        url: 'https://hermes-agent.nousresearch.com/',
       },
       {
         name: 'Hornet',
@@ -611,6 +626,11 @@ const tools = [
         url: 'https://hark.com/',
       },
       {
+        name: 'Hermes Agent',
+        description: "Self-hosted autonomous agent",
+        url: 'https://hermes-agent.nousresearch.com/',
+      },
+      {
         name: 'Lindy.ai',
         description: "AI assistant for tasks",
         url: 'https://www.lindy.ai/',
@@ -896,11 +916,6 @@ const tools = [
         url: 'https://a0.dev/',
       },
       {
-        name: 'Augment Code',
-        description: "AI coding platform",
-        url: 'https://www.augmentcode.com/',
-      },
-      {
         name: 'BLACKBOX AI',
         description: "Parallel coding agents",
         url: 'https://www.blackbox.ai/',
@@ -934,6 +949,11 @@ const tools = [
         name: 'Factory',
         description: "AI coding agents",
         url: 'https://factory.com/',
+      },
+      {
+        name: 'Harness Cosmos',
+        description: "Ticket-to-pull-request coding agent",
+        url: 'https://www.harness.io/products/cosmos-software-factory-agent',
       },
       {
         name: 'Morph',
@@ -1062,6 +1082,22 @@ const tools = [
         name: 'Siena',
         description: "Customer service agent for stores",
         url: 'https://www.siena.cx/',
+      },
+    ],
+  },
+  {
+    title: 'Customer Software',
+    section: 'Companies',
+    stack: [
+      {
+        name: 'Salesforce',
+        description: "Customer software company",
+        url: 'https://www.salesforce.com/',
+      },
+      {
+        name: 'Zendesk',
+        description: "Customer service software",
+        url: 'https://www.zendesk.com/',
       },
     ],
   },
@@ -1252,11 +1288,6 @@ const tools = [
         name: 'Fiddle',
         description: "Visual editor for GitHub sites",
         url: 'https://www.fiddle.is/',
-      },
-      {
-        name: 'Flint',
-        description: "Performance marketing",
-        url: 'https://www.flint.com/',
       },
       {
         name: 'Framer',
@@ -1455,11 +1486,6 @@ const tools = [
         url: 'https://github.com/anomalyco/rune',
       },
       {
-        name: 'Stainless',
-        description: "SDKs from OpenAPI specs",
-        url: 'https://www.stainless.com/',
-      },
-      {
         name: 'Stripe Projects',
         description: "Provision app services from the terminal",
         url: 'https://projects.dev/',
@@ -1571,9 +1597,9 @@ const tools = [
     section: 'Tools',
     stack: [
       {
-        name: 'BuildForever',
-        description: "Consumer product studio",
-        url: 'https://www.buildforever.com/',
+        name: 'Extra',
+        description: "AI email app",
+        url: 'https://extra.email/',
       },
       {
         name: 'Lightfern',
@@ -1591,9 +1617,9 @@ const tools = [
         url: 'https://resend.com',
       },
       {
-        name: 'Superhuman',
+        name: 'Superhuman Mail',
         description: "Fast email app",
-        url: 'https://superhuman.com',
+        url: 'https://superhuman.com/mail',
       },
       {
         name: 'Zero Email',
@@ -1670,6 +1696,17 @@ const tools = [
         name: 'Tessera',
         description: "Speeds up ERP modernization",
         url: 'https://tesseralabs.ai/',
+      },
+    ],
+  },
+  {
+    title: 'Enterprise Software',
+    section: 'Companies',
+    stack: [
+      {
+        name: 'Workday',
+        description: "Enterprise software for work",
+        url: 'https://www.workday.com/',
       },
     ],
   },
@@ -1859,16 +1896,6 @@ const tools = [
     title: 'GPUs',
     section: 'Companies',
     stack: [
-      {
-        name: 'Modal',
-        description: "Serverless GPU compute",
-        url: 'https://modal.com',
-      },
-      {
-        name: 'Starcloud',
-        description: "Data centers in orbit",
-        url: 'https://www.starcloud.com/',
-      },
     ],
   },
   {
@@ -2273,6 +2300,11 @@ const tools = [
         url: 'https://conversion.ai/',
       },
       {
+        name: 'Flint',
+        description: "Performance marketing",
+        url: 'https://www.flint.com/',
+      },
+      {
         name: 'Hightouch',
         description: "Customer data platform",
         url: 'https://hightouch.com/',
@@ -2659,6 +2691,28 @@ const tools = [
         name: 'Startup Principles by Abhay Venkatesh',
         description: "Startup principles",
         url: 'https://docs.google.com/document/d/1QFR3scxuGSY848qA7JDYEHI2uVB7f5nzIj_jIH7ihZQ/edit?tab=t.0',
+      },
+    ],
+  },
+  {
+    title: 'Product Studios',
+    section: 'Companies',
+    stack: [
+      {
+        name: 'BuildForever',
+        description: "Consumer product studio",
+        url: 'https://www.buildforever.com/',
+      },
+    ],
+  },
+  {
+    title: 'Productivity',
+    section: 'Companies',
+    stack: [
+      {
+        name: 'Superhuman',
+        description: "AI productivity company",
+        url: 'https://superhuman.com/',
       },
     ],
   },
@@ -3144,6 +3198,17 @@ const tools = [
         name: 'Overlap',
         description: "Video ads for social",
         url: 'https://overlap.ai/',
+      },
+    ],
+  },
+  {
+    title: 'Software Delivery',
+    section: 'Companies',
+    stack: [
+      {
+        name: 'Harness',
+        description: "Software delivery platform",
+        url: 'https://www.harness.io/',
       },
     ],
   },
