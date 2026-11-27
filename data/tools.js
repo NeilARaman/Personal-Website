@@ -410,6 +410,11 @@ const tools = [
         url: 'https://usebrainbase.com/',
       },
       {
+        name: 'Cognition',
+        description: "AI software engineering company building advanced developer tools.",
+        url: 'https://cognition-labs.com/',
+      },
+      {
         name: 'doubleAI',
         description: "Frontier AI lab for science and engineering — idea search, formal verification, and Maxwell, a Code Execution Model that acts as an agent of the machine.",
         url: 'https://www.doubleai.com/',
@@ -884,11 +889,6 @@ const tools = [
         name: 'Capy',
         description: "IDE for orchestrating parallel coding agents from one dashboard with sandboxed environments.",
         url: 'https://capy.ai/',
-      },
-      {
-        name: 'Cognition',
-        description: "AI software engineering company building advanced developer tools.",
-        url: 'https://cognition-labs.com/',
       },
       {
         name: 'Cubic',
