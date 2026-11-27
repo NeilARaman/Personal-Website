@@ -238,6 +238,11 @@ const tools = [
         url: 'https://nebius.com/',
       },
       {
+        name: 'Prime Intellect',
+        description: "GPU platform for training models",
+        url: 'https://www.primeintellect.ai/',
+      },
+      {
         name: 'Together AI',
         description: "Open-model AI cloud",
         url: 'https://www.together.ai/',
@@ -520,14 +525,14 @@ const tools = [
         url: 'https://periodic.com/',
       },
       {
-        name: 'Prime Intellect',
-        description: "GPU platform for training models",
-        url: 'https://www.primeintellect.ai/',
-      },
-      {
         name: 'Reflection',
         description: "Open-weight AI models",
         url: 'https://reflection.ai/',
+      },
+      {
+        name: 'Relixir',
+        description: "Company behind Rex",
+        url: 'https://www.relixir.ai/',
       },
       {
         name: 'Ricursive Intelligence',
@@ -1292,11 +1297,6 @@ const tools = [
         name: 'Softlight',
         description: "AI product design",
         url: 'https://softlight.com/',
-      },
-      {
-        name: 'Tailwind Plus',
-        description: "UI components and templates",
-        url: 'https://tailwindcss.com/plus',
       },
       {
         name: 'Variant',
