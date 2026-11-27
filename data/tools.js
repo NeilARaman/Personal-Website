@@ -705,6 +705,11 @@ const tools = [
     section: 'Companies',
     stack: [
       {
+        name: 'Adaptyv Bio',
+        description: "Automated lab for protein design",
+        url: 'https://www.adaptyvbio.com/',
+      },
+      {
         name: 'Apoha',
         description: "Sensing for drug molecules",
         url: 'https://www.apoha.com/',
@@ -715,9 +720,19 @@ const tools = [
         url: 'https://capable.com/',
       },
       {
+        name: 'CellType',
+        description: "Simulates biology",
+        url: 'https://www.celltype.com/',
+      },
+      {
         name: 'Chai Discovery',
         description: "AI for drug discovery",
         url: 'https://www.chaidiscovery.com/',
+      },
+      {
+        name: 'Edison Scientific',
+        description: "AI for scientific R&D",
+        url: 'https://edisonscientific.com/',
       },
       {
         name: 'Formation Bio',
