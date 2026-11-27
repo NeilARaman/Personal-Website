@@ -1299,6 +1299,11 @@ const tools = [
         url: 'https://softlight.com/',
       },
       {
+        name: 'Tailwind',
+        description: "CSS framework",
+        url: 'https://tailwindcss.com/',
+      },
+      {
         name: 'Variant',
         description: "Generates UI from text",
         url: 'https://variant.com/',
