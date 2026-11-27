@@ -76,30 +76,52 @@ const tools = new Function(cleanSrc + '; return tools;')();
 
 // --- Tools page ---
 
-let toolsHtml = head({
-  title: 'Tools/Companies — Neil Raman',
-  description: 'Tools and companies curated by Neil Raman.',
-  path: '/tools',
-});
-toolsHtml += nav('/tools');
-toolsHtml += `\n  <main id="main" class="tools-page">\n    <h1>Tools/Companies</h1>\n`;
+const SECTIONS = ['Tools', 'Companies', 'Library'];
+const missingSection = tools.filter((category) => !SECTIONS.includes(category.section));
+if (missingSection.length) {
+  throw new Error('Tools missing a section: ' + missingSection.map((category) => category.title).join(', '));
+}
 
-for (const category of tools) {
+function renderCategory(category) {
   const slug = slugify(category.title);
   const count = category.stack.length;
-  toolsHtml += `    <section class="tool-category" id="${slug}">\n`;
-  toolsHtml += `      <h2>${escapeHtml(category.title)} <span>${count}</span></h2>\n`;
-  toolsHtml += `      <ul>\n`;
+  let html = `      <section class="tool-category" id="${slug}">\n`;
+  html += `        <h3>${escapeHtml(category.title)} <span>${count}</span></h3>\n`;
+  html += `        <ul>\n`;
   searchIndex.push({ t: category.title, h: `/tools#${slug}`, k: 'category' });
   for (const tool of category.stack) {
-    const title = tool.description ? ` title="${escapeAttr(tool.description)}"` : '';
     const url = sanitizeUrl(tool.url);
-    toolsHtml += `        <li><a href="${escapeAttr(url)}"${title} target="_blank" rel="noopener">${escapeHtml(tool.name)}</a></li>\n`;
+    const description = tool.description
+      ? `\n          <span class="tool-desc">${escapeHtml(tool.description)}</span>`
+      : '';
+    html += `          <li><a href="${escapeAttr(url)}" target="_blank" rel="noopener">${escapeHtml(tool.name)}</a>${description}</li>\n`;
     const entry = { t: tool.name, h: url, k: 'tool', c: category.title };
     if (tool.description) entry.d = tool.description;
     searchIndex.push(entry);
   }
-  toolsHtml += `      </ul>\n`;
+  html += `        </ul>\n`;
+  html += `      </section>\n`;
+  return html;
+}
+
+let toolsHtml = head({
+  title: 'Tools/Companies — Neil Raman',
+  description: 'Tools, companies, and a library curated by Neil Raman.',
+  path: '/tools',
+});
+toolsHtml += nav('/tools');
+toolsHtml += `\n  <main id="main" class="tools-page">\n    <h1>Tools/Companies</h1>\n`;
+toolsHtml += `    <div class="tools-sections">\n`;
+for (const section of SECTIONS) {
+  toolsHtml += `      <a href="#section-${slugify(section)}">${escapeHtml(section)}</a>\n`;
+}
+toolsHtml += `    </div>\n`;
+
+for (const section of SECTIONS) {
+  const categories = tools.filter((category) => category.section === section);
+  toolsHtml += `    <section class="tool-section" id="section-${slugify(section)}">\n`;
+  toolsHtml += `      <h2>${escapeHtml(section)}</h2>\n`;
+  for (const category of categories) toolsHtml += renderCategory(category);
   toolsHtml += `    </section>\n`;
 }
 

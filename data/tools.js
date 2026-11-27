@@ -1,6 +1,7 @@
 const tools = [
   {
     title: 'Accelerators',
+    section: 'Library',
     stack: [
       {
         name: 'a16z speedrun',
@@ -101,6 +102,7 @@ const tools = [
   },
   {
     title: 'Accounting',
+    section: 'Tools',
     stack: [
       {
         name: 'Campfire',
@@ -141,6 +143,7 @@ const tools = [
   },
   {
     title: 'Aerospace',
+    section: 'Companies',
     stack: [
       {
         name: 'Astranis',
@@ -156,6 +159,7 @@ const tools = [
   },
   {
     title: 'AI Art',
+    section: 'Tools',
     stack: [
       {
         name: 'Black Forest Labs',
@@ -206,6 +210,7 @@ const tools = [
   },
   {
     title: 'AI Clouds',
+    section: 'Companies',
     stack: [
       {
         name: 'CoreWeave',
@@ -241,6 +246,7 @@ const tools = [
   },
   {
     title: 'AI Infrastructure',
+    section: 'Companies',
     stack: [
       {
         name: 'Abundant',
@@ -376,6 +382,7 @@ const tools = [
   },
   {
     title: 'AI Research Labs',
+    section: 'Companies',
     stack: [
       {
         name: 'Adaption Labs',
@@ -561,6 +568,7 @@ const tools = [
   },
   {
     title: 'Assistants',
+    section: 'Tools',
     stack: [
       {
         name: 'Cora',
@@ -611,6 +619,7 @@ const tools = [
   },
   {
     title: 'Authentication',
+    section: 'Tools',
     stack: [
       {
         name: 'Clerk',
@@ -631,6 +640,7 @@ const tools = [
   },
   {
     title: 'Aviation',
+    section: 'Companies',
     stack: [
       {
         name: 'Rove Miles',
@@ -641,6 +651,7 @@ const tools = [
   },
   {
     title: 'Banking',
+    section: 'Tools',
     stack: [
       {
         name: 'Brex',
@@ -671,6 +682,7 @@ const tools = [
   },
   {
     title: 'Biotech',
+    section: 'Companies',
     stack: [
       {
         name: 'Apoha',
@@ -716,6 +728,7 @@ const tools = [
   },
   {
     title: 'Blogging',
+    section: 'Tools',
     stack: [
       {
         name: 'Medium',
@@ -731,6 +744,7 @@ const tools = [
   },
   {
     title: 'Books',
+    section: 'Library',
     stack: [
       {
         name: 'GDL Book',
@@ -781,6 +795,7 @@ const tools = [
   },
   {
     title: 'Building Resources',
+    section: 'Library',
     stack: [
       {
         name: 'Build in College',
@@ -801,6 +816,7 @@ const tools = [
   },
   {
     title: 'Cap Table Management',
+    section: 'Tools',
     stack: [
       {
         name: 'AngelList',
@@ -821,6 +837,7 @@ const tools = [
   },
   {
     title: 'Coaching',
+    section: 'Library',
     stack: [
       {
         name: 'Avra',
@@ -841,6 +858,7 @@ const tools = [
   },
   {
     title: 'Coding',
+    section: 'Tools',
     stack: [
       {
         name: 'a0.dev',
@@ -888,6 +906,11 @@ const tools = [
         url: 'https://detail.dev/',
       },
       {
+        name: 'Devin',
+        description: "Coding agent from Cognition.",
+        url: 'https://devin.ai',
+      },
+      {
         name: 'Factory',
         description: "AI software development agents in a native IDE.",
         url: 'https://factory.ai/',
@@ -923,11 +946,6 @@ const tools = [
         url: 'https://www.warp.dev/',
       },
       {
-        name: 'Windsurf',
-        description: "Powerful AI code editor (formerly Codeium) for enhanced development workflows.",
-        url: 'https://windsurf.com',
-      },
-      {
         name: 'Zed',
         description: "High-performance code editor written in Rust with built-in AI agents.",
         url: 'https://zed.dev',
@@ -936,6 +954,7 @@ const tools = [
   },
   {
     title: 'Communications',
+    section: 'Companies',
     stack: [
       {
         name: 'Ghost',
@@ -951,6 +970,7 @@ const tools = [
   },
   {
     title: 'CRMs',
+    section: 'Tools',
     stack: [
       {
         name: 'Attio',
@@ -986,6 +1006,7 @@ const tools = [
   },
   {
     title: 'Customer Experience',
+    section: 'Tools',
     stack: [
       {
         name: 'Cresta',
@@ -1021,6 +1042,7 @@ const tools = [
   },
   {
     title: 'Data Analytics',
+    section: 'Tools',
     stack: [
       {
         name: 'Ario',
@@ -1066,6 +1088,7 @@ const tools = [
   },
   {
     title: 'Databases',
+    section: 'Tools',
     stack: [
       {
         name: 'Firebase',
@@ -1106,6 +1129,7 @@ const tools = [
   },
   {
     title: 'Defense Contracting',
+    section: 'Companies',
     stack: [
       {
         name: 'Sweetspot',
@@ -1121,6 +1145,7 @@ const tools = [
   },
   {
     title: 'Defense Tech',
+    section: 'Companies',
     stack: [
       {
         name: 'Andrenam',
@@ -1176,6 +1201,7 @@ const tools = [
   },
   {
     title: 'Design',
+    section: 'Tools',
     stack: [
       {
         name: 'Arcade Labs',
@@ -1276,6 +1302,7 @@ const tools = [
   },
   {
     title: 'Developer Tools',
+    section: 'Tools',
     stack: [
       {
         name: 'Anima',
@@ -1431,6 +1458,7 @@ const tools = [
   },
   {
     title: 'Documentation',
+    section: 'Tools',
     stack: [
       {
         name: 'GitBook',
@@ -1446,6 +1474,7 @@ const tools = [
   },
   {
     title: 'Documents',
+    section: 'Tools',
     stack: [
       {
         name: 'Agree.com',
@@ -1471,6 +1500,7 @@ const tools = [
   },
   {
     title: 'Domain Names',
+    section: 'Tools',
     stack: [
       {
         name: 'Porkbun',
@@ -1481,6 +1511,7 @@ const tools = [
   },
   {
     title: 'Drone Delivery',
+    section: 'Companies',
     stack: [
       {
         name: 'Zipline',
@@ -1491,6 +1522,7 @@ const tools = [
   },
   {
     title: 'E-commerce',
+    section: 'Tools',
     stack: [
       {
         name: 'District',
@@ -1516,6 +1548,7 @@ const tools = [
   },
   {
     title: 'Email',
+    section: 'Tools',
     stack: [
       {
         name: 'BuildForever',
@@ -1551,6 +1584,7 @@ const tools = [
   },
   {
     title: 'Enterprise AI',
+    section: 'Tools',
     stack: [
       {
         name: 'Ciridae',
@@ -1621,6 +1655,7 @@ const tools = [
   },
   {
     title: 'Entertainment',
+    section: 'Companies',
     stack: [
       {
         name: 'Status',
@@ -1631,6 +1666,7 @@ const tools = [
   },
   {
     title: 'Event Planning',
+    section: 'Tools',
     stack: [
       {
         name: 'Luma',
@@ -1646,6 +1682,7 @@ const tools = [
   },
   {
     title: 'Finance/Fintech',
+    section: 'Companies',
     stack: [
       {
         name: 'AlphaSense',
@@ -1741,6 +1778,7 @@ const tools = [
   },
   {
     title: 'Food/Beverage',
+    section: 'Companies',
     stack: [
       {
         name: 'Loonen',
@@ -1751,6 +1789,7 @@ const tools = [
   },
   {
     title: 'Fundraising',
+    section: 'Tools',
     stack: [
       {
         name: 'Signal',
@@ -1766,6 +1805,7 @@ const tools = [
   },
   {
     title: 'Generative Engine Optimization',
+    section: 'Tools',
     stack: [
       {
         name: 'Daydream',
@@ -1786,6 +1826,7 @@ const tools = [
   },
   {
     title: 'Govtech',
+    section: 'Companies',
     stack: [
       {
         name: 'The Antifraud Company',
@@ -1796,6 +1837,7 @@ const tools = [
   },
   {
     title: 'GPUs',
+    section: 'Companies',
     stack: [
       {
         name: 'Modal',
@@ -1811,6 +1853,7 @@ const tools = [
   },
   {
     title: 'Guides',
+    section: 'Library',
     stack: [
       {
         name: 'Clay\'s EA Take-Home',
@@ -1846,6 +1889,7 @@ const tools = [
   },
   {
     title: 'Hardware Engineering',
+    section: 'Companies',
     stack: [
       {
         name: 'American Turbines',
@@ -1886,6 +1930,7 @@ const tools = [
   },
   {
     title: 'Healthcare AI',
+    section: 'Companies',
     stack: [
       {
         name: 'Ambience Healthcare',
@@ -1981,6 +2026,7 @@ const tools = [
   },
   {
     title: 'HR/Payroll',
+    section: 'Tools',
     stack: [
       {
         name: 'Corridor Advisors',
@@ -2011,6 +2057,7 @@ const tools = [
   },
   {
     title: 'Law',
+    section: 'Tools',
     stack: [
       {
         name: 'Crosby',
@@ -2056,6 +2103,7 @@ const tools = [
   },
   {
     title: 'Learning',
+    section: 'Library',
     stack: [
       {
         name: 'animations.dev',
@@ -2156,6 +2204,7 @@ const tools = [
   },
   {
     title: 'Longevity',
+    section: 'Companies',
     stack: [
       {
         name: 'Function Health',
@@ -2191,6 +2240,7 @@ const tools = [
   },
   {
     title: 'Marketing',
+    section: 'Tools',
     stack: [
       {
         name: 'Coframe',
@@ -2226,6 +2276,7 @@ const tools = [
   },
   {
     title: 'Math',
+    section: 'Tools',
     stack: [
       {
         name: 'Corca',
@@ -2246,6 +2297,7 @@ const tools = [
   },
   {
     title: 'Media',
+    section: 'Library',
     stack: [
       {
         name: 'Arena Magazine',
@@ -2266,6 +2318,7 @@ const tools = [
   },
   {
     title: 'Mining',
+    section: 'Companies',
     stack: [
       {
         name: 'Mariana Minerals',
@@ -2276,6 +2329,7 @@ const tools = [
   },
   {
     title: 'Modeling',
+    section: 'Companies',
     stack: [
       {
         name: 'Adam',
@@ -2296,6 +2350,7 @@ const tools = [
   },
   {
     title: 'Monitoring/Analytics',
+    section: 'Tools',
     stack: [
       {
         name: 'Better Stack',
@@ -2356,6 +2411,7 @@ const tools = [
   },
   {
     title: 'Music',
+    section: 'Companies',
     stack: [
       {
         name: 'UnitedMasters',
@@ -2366,6 +2422,7 @@ const tools = [
   },
   {
     title: 'Neurotech',
+    section: 'Companies',
     stack: [
       {
         name: 'Blackrock Neurotech',
@@ -2411,6 +2468,7 @@ const tools = [
   },
   {
     title: 'Parenting',
+    section: 'Companies',
     stack: [
       {
         name: 'Nanit',
@@ -2421,6 +2479,7 @@ const tools = [
   },
   {
     title: 'Personal Websites',
+    section: 'Library',
     stack: [
       {
         name: 'Angus Emmerson',
@@ -2531,6 +2590,7 @@ const tools = [
   },
   {
     title: 'Philanthropic Organizations',
+    section: 'Companies',
     stack: [
       {
         name: 'Ballast',
@@ -2551,6 +2611,7 @@ const tools = [
   },
   {
     title: 'Podcasts',
+    section: 'Library',
     stack: [
       {
         name: 'Incumbents and Insurgents',
@@ -2561,6 +2622,7 @@ const tools = [
   },
   {
     title: 'Presentations',
+    section: 'Tools',
     stack: [
       {
         name: 'Chronicle',
@@ -2576,6 +2638,7 @@ const tools = [
   },
   {
     title: 'Principles',
+    section: 'Library',
     stack: [
       {
         name: 'iNaval',
@@ -2591,6 +2654,7 @@ const tools = [
   },
   {
     title: 'Programs/Scholarships',
+    section: 'Library',
     stack: [
       {
         name: 'Angel Track',
@@ -2636,6 +2700,7 @@ const tools = [
   },
   {
     title: 'Proptech',
+    section: 'Companies',
     stack: [
       {
         name: 'Arcway',
@@ -2666,6 +2731,7 @@ const tools = [
   },
   {
     title: 'Quantum Computing',
+    section: 'Companies',
     stack: [
       {
         name: 'PsiQuantum',
@@ -2676,6 +2742,7 @@ const tools = [
   },
   {
     title: 'Reading',
+    section: 'Library',
     stack: [
       {
         name: 'alphaXiv',
@@ -2756,6 +2823,7 @@ const tools = [
   },
   {
     title: 'Recruiting',
+    section: 'Tools',
     stack: [
       {
         name: 'Ashby',
@@ -2796,6 +2864,7 @@ const tools = [
   },
   {
     title: 'Robotics',
+    section: 'Companies',
     stack: [
       {
         name: 'Antioch',
@@ -2866,6 +2935,7 @@ const tools = [
   },
   {
     title: 'Sales/GTM/User Research',
+    section: 'Tools',
     stack: [
       {
         name: 'Aaru',
@@ -2956,6 +3026,7 @@ const tools = [
   },
   {
     title: 'Security',
+    section: 'Tools',
     stack: [
       {
         name: 'AIUC',
@@ -3026,6 +3097,7 @@ const tools = [
   },
   {
     title: 'Skills',
+    section: 'Tools',
     stack: [
       {
         name: 'Event Prospecting',
@@ -3036,6 +3108,7 @@ const tools = [
   },
   {
     title: 'Social Media/Video/UGC',
+    section: 'Tools',
     stack: [
       {
         name: 'Argil',
@@ -3071,6 +3144,7 @@ const tools = [
   },
   {
     title: 'Testing/QA',
+    section: 'Tools',
     stack: [
       {
         name: 'Firegoat',
@@ -3101,6 +3175,7 @@ const tools = [
   },
   {
     title: 'Travel',
+    section: 'Tools',
     stack: [
       {
         name: 'Odessia',
@@ -3111,6 +3186,7 @@ const tools = [
   },
   {
     title: 'Venture Studios',
+    section: 'Companies',
     stack: [
       {
         name: 'Special',
@@ -3121,6 +3197,7 @@ const tools = [
   },
   {
     title: 'Voice',
+    section: 'Tools',
     stack: [
       {
         name: 'AssemblyAI',
@@ -3166,6 +3243,7 @@ const tools = [
   },
   {
     title: 'Web Browsers/Use',
+    section: 'Tools',
     stack: [
       {
         name: 'Anchor',
@@ -3231,6 +3309,7 @@ const tools = [
   },
   {
     title: 'Writing',
+    section: 'Tools',
     stack: [
       {
         name: 'Grammarly',
@@ -3251,6 +3330,7 @@ const tools = [
   },
   {
     title: 'YouTube Videos',
+    section: 'Library',
     stack: [
       {
         name: 'Alien Life and the Myelin Sheath Solution to the Fermi Paradox',
