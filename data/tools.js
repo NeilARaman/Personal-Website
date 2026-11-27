@@ -293,6 +293,11 @@ const tools = [
         url: 'https://e2b.dev/',
       },
       {
+        name: 'Epochal',
+        description: "Time Portal for AI agents — search and fetch the web as it existed on a past date for RL environments, forecasting, backtesting, and post-mortems.",
+        url: 'https://epochal.com/',
+      },
+      {
         name: 'Hermes Agent',
         description: "Open-source autonomous agent from Nous Research that lives on your server, remembers what it learns, and grows more capable the longer it runs.",
         url: 'https://hermes-agent.nousresearch.com/',
@@ -823,6 +828,11 @@ const tools = [
         url: 'https://www.avracap.com/',
       },
       {
+        name: 'Thormeier',
+        description: "LinkedIn founder brand advisory and execution for B2B SaaS and AI founders — strategy and done-for-you content to grow presence and drive pipeline.",
+        url: 'https://thormeier.co/',
+      },
+      {
         name: 'Titan',
         description: "Curated coaching network matching Series A to C founders with vetted coaches who've scaled startups, exited, or coached unicorn founders.",
         url: 'https://www.withtitan.com/',
@@ -1323,6 +1333,11 @@ const tools = [
         url: 'https://www.gitreverse.com/',
       },
       {
+        name: 'HeroUI Pro',
+        description: "Premium React and React Native components, templates, and design systems for production apps — with MCP and agent skills for coding agents.",
+        url: 'https://heroui.pro/',
+      },
+      {
         name: 'InsForge',
         description: "Backend-as-a-service built for AI coding agents with database, auth, storage, and deployment.",
         url: 'https://insforge.dev/',
@@ -1383,9 +1398,19 @@ const tools = [
         url: 'https://render.com/',
       },
       {
+        name: 'Rune',
+        description: "Native GPU-rendered Rust UI framework for desktop, iOS, and web — built so coding agents can run apps headless, render PNGs, inspect the element tree, and drive scripted input.",
+        url: 'https://github.com/anomalyco/rune',
+      },
+      {
         name: 'Stainless',
         description: "Generates production-ready SDKs, API documentation, and MCP servers from OpenAPI specifications.",
         url: 'https://www.stainless.com/',
+      },
+      {
+        name: 'Stripe Projects',
+        description: "CLI to provision app services (hosting, databases, auth, AI) and credentials from the terminal — built for developers and coding agents, with billing shared across providers.",
+        url: 'https://projects.dev/',
       },
       {
         name: 'Superflex',
@@ -2578,6 +2603,11 @@ const tools = [
         url: 'https://alignment.anthropic.com/2024/anthropic-fellows-program/',
       },
       {
+        name: 'District Community',
+        description: "Member-owned community for category-defining founders and investors — peer groups, expert hours, curated events, and focused programming.",
+        url: 'https://www.joindistrict.com/',
+      },
+      {
         name: 'External Researcher Access Program',
         description: "Anthropic's program for external AI research collaboration.",
         url: 'https://support.anthropic.com/en/articles/9125743-what-is-the-external-researcher-access-program',
@@ -2796,6 +2826,11 @@ const tools = [
         name: 'Mind Robotics',
         description: "Industrial robotics company building collaborative robot platforms for automotive manufacturing, partnered with Rivian.",
         url: 'https://www.mindrobotics.com/',
+      },
+      {
+        name: 'Mosaic Intelligence',
+        description: "Embodied intelligence and robotics for surgery — perception and intelligent machines that expand endovascular procedures beyond a single operator’s hand and expertise.",
+        url: 'https://mosaicintelligence.xyz/',
       },
       {
         name: 'Pittsburgh Robotics Network',
