@@ -82,8 +82,14 @@ if (missingSection.length) {
   throw new Error('Tools missing a section: ' + missingSection.map((category) => category.title).join(', '));
 }
 
+const seenCategoryIds = new Set();
+
 function renderCategory(category) {
-  const slug = slugify(category.title);
+  const slug = slugify(category.id || category.title);
+  if (seenCategoryIds.has(slug)) {
+    throw new Error('Duplicate tools heading id: ' + slug);
+  }
+  seenCategoryIds.add(slug);
   const count = category.stack.length;
   let html = `      <section class="tool-category" id="${slug}">\n`;
   html += `        <h3>${escapeHtml(category.title)} <span>${count}</span></h3>\n`;

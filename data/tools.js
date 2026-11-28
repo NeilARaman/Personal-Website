@@ -961,11 +961,6 @@ const tools = [
         url: 'https://www.morphllm.com/',
       },
       {
-        name: 'OB-1',
-        description: "Terminal coding agent",
-        url: 'https://www.openblocklabs.com/',
-      },
-      {
         name: 'Omnara',
         description: "Remote control for coding agents",
         url: 'https://www.omnara.com/',
@@ -1920,6 +1915,7 @@ const tools = [
   },
   {
     title: 'Generative Engine Optimization',
+    id: 'companies-generative-engine-optimization',
     section: 'Companies',
     stack: [
       {
