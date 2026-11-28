@@ -1893,12 +1893,6 @@ const tools = [
     ],
   },
   {
-    title: 'GPUs',
-    section: 'Companies',
-    stack: [
-    ],
-  },
-  {
     title: 'Guides',
     section: 'Library',
     stack: [
