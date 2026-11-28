@@ -1882,17 +1882,6 @@ const tools = [
     ],
   },
   {
-    title: 'Govtech',
-    section: 'Companies',
-    stack: [
-      {
-        name: 'The Antifraud Company',
-        description: "Finds fraud in government spending",
-        url: 'https://antifraudcompany.com/',
-      },
-    ],
-  },
-  {
     title: 'Guides',
     section: 'Library',
     stack: [
