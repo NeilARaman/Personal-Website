@@ -167,8 +167,8 @@ const tools = [
     section: 'Tools',
     stack: [
       {
-        name: 'Black Forest Labs',
-        description: "FLUX image models",
+        name: 'FLUX',
+        description: "Image, video, and audio models",
         url: 'https://bfl.ai/',
       },
       {
@@ -425,6 +425,11 @@ const tools = [
         url: 'https://www.arenaphysica.com/',
       },
       {
+        name: 'Black Forest Labs',
+        description: "Frontier lab behind FLUX",
+        url: 'https://bfl.ai/',
+      },
+      {
         name: 'Brainbase',
         description: "AI employee with its own computer",
         url: 'https://brainbaselabs.com/',
@@ -545,11 +550,6 @@ const tools = [
         url: 'https://reflection.ai/',
       },
       {
-        name: 'Relixir',
-        description: "Company behind Rex",
-        url: 'https://www.relixir.ai/',
-      },
-      {
         name: 'Ricursive Intelligence',
         description: "AI for chip design",
         url: 'https://www.ricursive.com/',
@@ -611,14 +611,14 @@ const tools = [
         url: 'https://cora.computer/',
       },
       {
+        name: 'Core',
+        description: "On-device personal AI computer",
+        url: 'https://ghost.ai/',
+      },
+      {
         name: 'Fyxer AI',
         description: "AI executive assistant",
         url: 'https://www.fyxer.com/',
-      },
-      {
-        name: 'Ghost AI',
-        description: "On-device personal AI",
-        url: 'https://ghost.ai/',
       },
       {
         name: 'Hark',
@@ -695,7 +695,7 @@ const tools = [
     stack: [
       {
         name: 'Brex',
-        description: "Business finance for startups",
+        description: "Brex by Capital One",
         url: 'https://www.brex.com/',
       },
       {
@@ -1265,16 +1265,6 @@ const tools = [
     section: 'Tools',
     stack: [
       {
-        name: 'Arcade Labs',
-        description: "Design studio",
-        url: 'https://arcade.la/',
-      },
-      {
-        name: 'basement.studio',
-        description: "Design and web studio",
-        url: 'https://basement.studio/',
-      },
-      {
         name: 'Cavalry',
         description: "Motion graphics software",
         url: 'https://cavalry.studio/en/',
@@ -1293,21 +1283,6 @@ const tools = [
         name: 'Framer',
         description: "Website builder",
         url: 'https://www.framer.com/',
-      },
-      {
-        name: 'fromanother',
-        description: "Creative studio",
-        url: 'https://www.fromanother.love/',
-      },
-      {
-        name: 'lowercase',
-        description: "Design studio",
-        url: 'https://www.lowercase.club/',
-      },
-      {
-        name: 'Mouthwash Studio',
-        description: "Design studio",
-        url: 'https://mouthwash.studio/',
       },
       {
         name: 'Paper',
@@ -1330,16 +1305,6 @@ const tools = [
         url: 'https://refero.design/',
       },
       {
-        name: 'Silver Creative',
-        description: "Film and creative studio",
-        url: 'https://silvercreative.co/',
-      },
-      {
-        name: 'Slope',
-        description: "Brand and web agency",
-        url: 'https://www.slope.agency/',
-      },
-      {
         name: 'Softlight',
         description: "AI product design",
         url: 'https://softlight.com/',
@@ -1353,6 +1318,47 @@ const tools = [
         name: 'Variant',
         description: "Generates UI from text",
         url: 'https://variant.com/',
+      },
+    ],
+  },
+  {
+    title: 'Design Studios',
+    section: 'Companies',
+    stack: [
+      {
+        name: 'Arcade Labs',
+        description: "Design studio",
+        url: 'https://arcade.la/',
+      },
+      {
+        name: 'basement.studio',
+        description: "Design and web studio",
+        url: 'https://basement.studio/',
+      },
+      {
+        name: 'fromanother',
+        description: "Creative studio",
+        url: 'https://www.fromanother.love/',
+      },
+      {
+        name: 'lowercase',
+        description: "Design studio",
+        url: 'https://www.lowercase.club/',
+      },
+      {
+        name: 'Mouthwash Studio',
+        description: "Design studio",
+        url: 'https://mouthwash.studio/',
+      },
+      {
+        name: 'Silver Creative',
+        description: "Film and creative studio",
+        url: 'https://silvercreative.co/',
+      },
+      {
+        name: 'Slope',
+        description: "Brand and web agency",
+        url: 'https://www.slope.agency/',
       },
     ],
   },
@@ -1865,11 +1871,6 @@ const tools = [
     section: 'Tools',
     stack: [
       {
-        name: 'Daydream',
-        description: "SEO and GEO agency",
-        url: 'https://www.withdaydream.com/',
-      },
-      {
         name: 'Profound',
         description: "Shows up in AI answers",
         url: 'https://www.tryprofound.com/',
@@ -1918,6 +1919,22 @@ const tools = [
     ],
   },
   {
+    title: 'Generative Engine Optimization',
+    section: 'Companies',
+    stack: [
+      {
+        name: 'Daydream',
+        description: "SEO and GEO agency",
+        url: 'https://www.withdaydream.com/',
+      },
+      {
+        name: 'Relixir',
+        description: "Company behind Rex",
+        url: 'https://www.relixir.ai/',
+      },
+    ],
+  },
+  {
     title: 'Hardware Engineering',
     section: 'Companies',
     stack: [
@@ -1925,6 +1942,11 @@ const tools = [
         name: 'American Turbines',
         description: "Compact gas turbines",
         url: 'https://americanturbines.com/',
+      },
+      {
+        name: 'Ghost',
+        description: "Personal AI computer",
+        url: 'https://ghost.ai/about',
       },
       {
         name: 'Heron Power',
@@ -2797,6 +2819,11 @@ const tools = [
         url: 'https://www.alphaxiv.org/',
       },
       {
+        name: 'ASPIRE',
+        description: "Robot learning system",
+        url: 'https://research.nvidia.com/labs/gear/aspire/',
+      },
+      {
         name: 'Boil the Ocean',
         description: "Essay on ambitious startups",
         url: 'https://garryslist.org/posts/boil-the-ocean',
@@ -2917,11 +2944,6 @@ const tools = [
         name: 'Antioch',
         description: "Simulation for robots",
         url: 'https://antioch.com/',
-      },
-      {
-        name: 'ASPIRE',
-        description: "Robot learning system",
-        url: 'https://research.nvidia.com/labs/gear/aspire/',
       },
       {
         name: 'Atoms',
