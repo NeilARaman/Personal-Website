@@ -398,6 +398,11 @@ const tools = [
         description: "Turns portals into APIs",
         url: 'https://supergood.ai/',
       },
+      {
+        name: 'Trajectory',
+        description: "Continual learning platform",
+        url: 'https://www.trajectory.ai/',
+      },
     ],
   },
   {
