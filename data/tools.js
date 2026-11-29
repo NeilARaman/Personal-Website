@@ -34,7 +34,7 @@ const tools = [
         url: 'https://elbowgrease.gutter.cc/',
       },
       {
-        name: 'F.inc',
+        name: 'Founders, Inc.',
         description: "Build space in Fort Mason",
         url: 'https://f.inc/',
       },
@@ -299,6 +299,11 @@ const tools = [
         url: 'https://bespokelabs.ai/',
       },
       {
+        name: 'Brainbase',
+        description: "Agent infrastructure for companies",
+        url: 'https://brainbaselabs.com/',
+      },
+      {
         name: 'Caveman',
         description: "Cuts AI agent costs",
         url: 'https://caveman.so/',
@@ -307,11 +312,6 @@ const tools = [
         name: 'Chalk',
         description: "Production platform for AI",
         url: 'https://chalk.ai/',
-      },
-      {
-        name: 'ClickHouse',
-        description: "Analytics database",
-        url: 'https://clickhouse.com/',
       },
       {
         name: 'Deeptune',
@@ -428,11 +428,6 @@ const tools = [
         name: 'Black Forest Labs',
         description: "Frontier lab behind FLUX",
         url: 'https://bfl.ai/',
-      },
-      {
-        name: 'Brainbase',
-        description: "AI employee with its own computer",
-        url: 'https://brainbaselabs.com/',
       },
       {
         name: 'Cognition',
@@ -580,11 +575,6 @@ const tools = [
         url: 'https://si.inc/',
       },
       {
-        name: 'Tavus',
-        description: "Real-time face-to-face AI",
-        url: 'https://www.tavus.io/',
-      },
-      {
         name: 'TypeSafe AI',
         description: "Models that return typed decisions",
         url: 'https://typesafe.ai/',
@@ -675,17 +665,6 @@ const tools = [
         name: 'WorkOS',
         description: "Enterprise SSO for apps",
         url: 'https://workos.com/',
-      },
-    ],
-  },
-  {
-    title: 'Aviation',
-    section: 'Companies',
-    stack: [
-      {
-        name: 'Rove Miles',
-        description: "Flight rewards",
-        url: 'https://www.rovemiles.com/',
       },
     ],
   },
@@ -807,7 +786,7 @@ const tools = [
         url: 'https://geometricdeeplearning.com/book/',
       },
       {
-        name: 'Hallucinopedia',
+        name: 'Halupedia',
         description: "Fictional encyclopedia",
         url: 'https://halupedia.com/',
       },
@@ -873,11 +852,6 @@ const tools = [
     title: 'Cap Table Management',
     section: 'Tools',
     stack: [
-      {
-        name: 'AngelList',
-        description: "Startup investing platform",
-        url: 'https://www.angellist.com/',
-      },
       {
         name: 'Carta',
         description: "Cap table management",
@@ -1147,6 +1121,11 @@ const tools = [
     section: 'Tools',
     stack: [
       {
+        name: 'ClickHouse',
+        description: "Analytics database",
+        url: 'https://clickhouse.com/',
+      },
+      {
         name: 'Firebase',
         description: "App backend",
         url: 'https://firebase.google.com/',
@@ -1382,6 +1361,11 @@ const tools = [
         url: 'https://bundui.io/',
       },
       {
+        name: 'Code Storage',
+        description: "Git storage for apps",
+        url: 'https://code.storage',
+      },
+      {
         name: 'Composio',
         description: "Connect apps in code",
         url: 'https://composio.dev/',
@@ -1467,11 +1451,6 @@ const tools = [
         url: 'https://orama.com/',
       },
       {
-        name: 'Pierre Computer Company',
-        description: "Infrastructure for machine work",
-        url: 'https://pierre.computer/',
-      },
-      {
         name: 'React Bits',
         description: "React patterns",
         url: 'https://reactbits.dev/',
@@ -1500,6 +1479,18 @@ const tools = [
         name: 'The Component Gallery',
         description: "Catalog of UI components",
         url: 'https://component.gallery/',
+      },
+    ],
+  },
+  {
+    title: 'Developer Tools',
+    id: 'companies-developer-tools',
+    section: 'Companies',
+    stack: [
+      {
+        name: 'Pierre Computer Company',
+        description: "Infrastructure for machine work",
+        url: 'https://pierre.computer/',
       },
     ],
   },
@@ -1746,6 +1737,11 @@ const tools = [
         name: 'AlphaSense',
         description: "Search for market research",
         url: 'https://www.alpha-sense.com/',
+      },
+      {
+        name: 'AngelList',
+        description: "Startup investing platform",
+        url: 'https://www.angellist.com/',
       },
       {
         name: 'Astor',
@@ -2984,7 +2980,7 @@ const tools = [
       {
         name: 'Sunday Robotics',
         description: "Home robot",
-        url: 'https://www.sunday.ai/blog/series-b',
+        url: 'https://www.sunday.ai/',
       },
       {
         name: 'Synphony',
@@ -3218,6 +3214,11 @@ const tools = [
     section: 'Tools',
     stack: [
       {
+        name: 'e2e',
+        description: "Open-source end-to-end tests",
+        url: 'https://e2e.com/',
+      },
+      {
         name: 'Firegoat',
         description: "Tests how agents use your product",
         url: 'https://firegoat.ai/',
@@ -3237,11 +3238,6 @@ const tools = [
         description: "Mobile app testing",
         url: 'https://qualgent.ai/',
       },
-      {
-        name: 'TesterArmy',
-        description: "AI tests for apps",
-        url: 'https://tester.army/',
-      },
     ],
   },
   {
@@ -3249,9 +3245,9 @@ const tools = [
     section: 'Tools',
     stack: [
       {
-        name: 'Odessia',
-        description: "AI travel agent",
-        url: 'https://odessia.com/',
+        name: 'Rove',
+        description: "Travel rewards",
+        url: 'https://www.rove.com/',
       },
     ],
   },
@@ -3294,6 +3290,11 @@ const tools = [
         name: 'Superwhisper',
         description: "Voice transcription",
         url: 'https://superwhisper.com/',
+      },
+      {
+        name: 'Tavus',
+        description: "Real-time face-to-face AI",
+        url: 'https://www.tavus.io/',
       },
       {
         name: 'Thoughtly',
