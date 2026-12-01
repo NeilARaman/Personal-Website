@@ -379,11 +379,6 @@ const tools = [
         url: 'https://withprotege.ai/',
       },
       {
-        name: 'Router',
-        description: "Cheaper LLM routing",
-        url: 'https://router.com/',
-      },
-      {
         name: 'Sail Research',
         description: "Inference and sandboxes for agents",
         url: 'https://www.sailresearch.com/',
@@ -997,11 +992,6 @@ const tools = [
         url: 'https://attio.com',
       },
       {
-        name: 'Day.ai',
-        description: "CRM that logs meetings and email",
-        url: 'https://day.ai/',
-      },
-      {
         name: 'Goodword',
         description: "Reminds you to stay in touch",
         url: 'https://www.goodword.com/',
@@ -1137,7 +1127,7 @@ const tools = [
       },
       {
         name: 'HelixDB',
-        description: "Graph and vector database",
+        description: "Foundry and graph database",
         url: 'https://www.helix-db.com/',
       },
       {
@@ -1388,7 +1378,7 @@ const tools = [
       {
         name: 'Effect',
         description: "TypeScript framework",
-        url: 'https://effectful.co/',
+        url: 'https://effect.website/',
       },
       {
         name: 'Entire',
@@ -1466,6 +1456,11 @@ const tools = [
         url: 'https://render.com/',
       },
       {
+        name: 'Router',
+        description: "Cheaper LLM routing",
+        url: 'https://router.com/',
+      },
+      {
         name: 'Rune',
         description: "Rust UI framework",
         url: 'https://github.com/anomalyco/rune',
@@ -1492,6 +1487,11 @@ const tools = [
     id: 'companies-developer-tools',
     section: 'Companies',
     stack: [
+      {
+        name: 'Effectful',
+        description: "Company behind Effect",
+        url: 'https://effectful.co/',
+      },
       {
         name: 'Pierre Computer Company',
         description: "Infrastructure for machine work",
@@ -1629,6 +1629,11 @@ const tools = [
     title: 'Enterprise AI',
     section: 'Tools',
     stack: [
+      {
+        name: 'Akai',
+        description: "Agents for company operations",
+        url: 'https://www.akai.run/',
+      },
       {
         name: 'Ciridae',
         description: "AI for service businesses",
@@ -1822,6 +1827,11 @@ const tools = [
         name: 'Q4',
         description: "Investor relations software",
         url: 'https://www.q4inc.com/',
+      },
+      {
+        name: 'Ramp',
+        description: "Spend management and cards",
+        url: 'https://ramp.com/',
       },
       {
         name: 'Rogo',
@@ -3047,6 +3057,11 @@ const tools = [
         name: 'Clodo',
         description: "Search for people",
         url: 'https://clodo.ai/',
+      },
+      {
+        name: 'Day.ai',
+        description: "Context graph for go-to-market",
+        url: 'https://day.ai/',
       },
       {
         name: 'GTM Goose Skills Library',
