@@ -192,11 +192,6 @@ const tools = [
         url: 'https://www.krea.ai/',
       },
       {
-        name: 'Lica',
-        description: "Editable layers from visuals",
-        url: 'https://lica.world/',
-      },
-      {
         name: 'Melius',
         description: "AI workspace for creatives",
         url: 'https://www.melius.com/',
@@ -465,11 +460,6 @@ const tools = [
         url: 'https://www.eliza.cool/',
       },
       {
-        name: 'Eragon',
-        description: "Models for enterprise data",
-        url: 'https://www.eragon.ai/',
-      },
-      {
         name: 'Essential AI',
         description: "Frontier AI research",
         url: 'https://www.essential.ai/',
@@ -513,6 +503,11 @@ const tools = [
         name: 'LABS.GOOGLE',
         description: "Google AI experiments",
         url: 'https://labs.google/',
+      },
+      {
+        name: 'Lica',
+        description: "Design AI research and benchmarks",
+        url: 'https://lica.world/',
       },
       {
         name: 'Lila Sciences',
@@ -1673,6 +1668,11 @@ const tools = [
         name: 'Dust',
         description: "Team workspace for AI agents",
         url: 'https://dust.tt/',
+      },
+      {
+        name: 'Eragon',
+        description: "Sovereign AI workspace",
+        url: 'https://www.eragon.ai/',
       },
       {
         name: 'HappyRobot',
@@ -3113,11 +3113,6 @@ const tools = [
         description: "Simulates customer reactions",
         url: 'https://www.simile.com/',
       },
-      {
-        name: 'Sixtyfour',
-        description: "Research on people and companies",
-        url: 'https://www.sixtyfour.ai/',
-      },
     ],
   },
   {
@@ -3168,6 +3163,11 @@ const tools = [
         name: 'Iru',
         description: "Device management",
         url: 'https://www.iru.com/',
+      },
+      {
+        name: 'Sixtyfour',
+        description: "Identity research for risk teams",
+        url: 'https://www.sixtyfour.ai/',
       },
       {
         name: 'Terra Security',
