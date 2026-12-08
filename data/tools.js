@@ -84,9 +84,9 @@ const tools = [
         url: 'https://thecannonproject.com/',
       },
       {
-        name: 'Vercel AI Accelerator',
+        name: 'Vercel X',
         description: "AI startup accelerator",
-        url: 'https://vercel.com/ai-accelerator',
+        url: 'https://vercel.com/x',
       },
       {
         name: 'Y Combinator',
@@ -104,6 +104,11 @@ const tools = [
     title: 'Accounting',
     section: 'Tools',
     stack: [
+      {
+        name: 'Agree.com',
+        description: "Billing and revenue recognition",
+        url: 'https://agree.com/',
+      },
       {
         name: 'Campfire',
         description: "Startup accounting",
@@ -123,6 +128,11 @@ const tools = [
         name: 'Glimpse',
         description: "Recovers retailer chargebacks",
         url: 'https://www.tryglimpse.com/',
+      },
+      {
+        name: 'Morphik',
+        description: "Back office for billing and close",
+        url: 'https://www.morphik.ai/',
       },
       {
         name: 'Open Ledger',
@@ -217,6 +227,11 @@ const tools = [
     title: 'AI Clouds',
     section: 'Companies',
     stack: [
+      {
+        name: 'Blackbox',
+        description: "Secure AI cloud",
+        url: 'https://www.blackbox.ai/',
+      },
       {
         name: 'CoreWeave',
         description: "AI cloud for training",
@@ -618,7 +633,7 @@ const tools = [
       {
         name: 'Hermes Agent',
         description: "Self-hosted autonomous agent",
-        url: 'https://hermes-agent.nousresearch.com/',
+        url: 'https://hermesagent.com/',
       },
       {
         name: 'Lindy.ai',
@@ -892,7 +907,7 @@ const tools = [
       {
         name: 'BLACKBOX AI',
         description: "Parallel coding agents",
-        url: 'https://www.blackbox.ai/',
+        url: 'https://www.blackbox.ai/agents',
       },
       {
         name: 'Capy',
@@ -1438,7 +1453,7 @@ const tools = [
       {
         name: 'Morphik',
         description: "RAG with visual search",
-        url: 'https://www.morphik.ai/',
+        url: 'https://dev.morphik.ai/',
       },
       {
         name: 'Orama',
@@ -1497,6 +1512,11 @@ const tools = [
         description: "Infrastructure for machine work",
         url: 'https://pierre.computer/',
       },
+      {
+        name: 'Vercel',
+        description: "Agentic infrastructure for apps",
+        url: 'https://vercel.com/',
+      },
     ],
   },
   {
@@ -1519,11 +1539,6 @@ const tools = [
     title: 'Documents',
     section: 'Tools',
     stack: [
-      {
-        name: 'Agree.com',
-        description: "E-signatures",
-        url: 'https://agree.com/',
-      },
       {
         name: 'Extend',
         description: "Extracts data from documents",
@@ -1629,6 +1644,11 @@ const tools = [
     title: 'Enterprise AI',
     section: 'Tools',
     stack: [
+      {
+        name: 'Akai',
+        description: "Agents for company operations",
+        url: 'https://www.akai.run/',
+      },
       {
         name: 'Ciridae',
         description: "AI for service businesses",
