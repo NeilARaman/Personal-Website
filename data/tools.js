@@ -555,6 +555,11 @@ const tools = [
         url: 'https://reflection.ai/',
       },
       {
+        name: 'Respan',
+        description: "Real-time foundation models",
+        url: 'https://www.respan.ai/',
+      },
+      {
         name: 'Ricursive Intelligence',
         description: "AI for chip design",
         url: 'https://www.ricursive.com/',
@@ -1108,11 +1113,6 @@ const tools = [
         name: 'Hilbert',
         description: "Growth analytics",
         url: 'https://hilberts.ai/',
-      },
-      {
-        name: 'Paradigm',
-        description: "Spreadsheet of research agents",
-        url: 'https://paradigmai.com/',
       },
       {
         name: 'Riveter',
@@ -1834,6 +1834,11 @@ const tools = [
         url: 'https://oscilar.com/',
       },
       {
+        name: 'Paradigm',
+        description: "Knowledge layer for finance firms",
+        url: 'https://paradigmai.com/',
+      },
+      {
         name: 'Pillar',
         description: "Commodity and currency hedging",
         url: 'https://www.pillarhq.com/',
@@ -2469,7 +2474,7 @@ const tools = [
       {
         name: 'Respan',
         description: "Tracing for AI agents",
-        url: 'https://www.respan.ai/',
+        url: 'https://www.respan.ai/ai-observability',
       },
       {
         name: 'Traversal',
