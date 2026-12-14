@@ -238,11 +238,6 @@ const tools = [
         url: 'https://www.crusoe.ai/',
       },
       {
-        name: 'Doubleword',
-        description: "Open-weight inference",
-        url: 'https://doubleword.ai/',
-      },
-      {
         name: 'Fireworks AI',
         description: "Training and inference cloud",
         url: 'https://fireworks.ai/',
@@ -332,6 +327,11 @@ const tools = [
         name: 'Deeptune',
         description: "Practice environments for agents",
         url: 'https://deeptune.com/',
+      },
+      {
+        name: 'Doubleword',
+        description: "Open-weight inference",
+        url: 'https://doubleword.ai/',
       },
       {
         name: 'E2B',
@@ -433,6 +433,11 @@ const tools = [
         name: 'Ai2',
         description: "Nonprofit AI research lab",
         url: 'https://allenai.org/',
+      },
+      {
+        name: 'Alterra Labs',
+        description: "AI research for healthcare",
+        url: 'https://www.alterralabs.com/',
       },
       {
         name: 'Andon Labs',
@@ -993,6 +998,11 @@ const tools = [
         name: 'Paradev',
         description: "Editor for parallel coding agents",
         url: 'https://paradev.com/',
+      },
+      {
+        name: 'Rex',
+        description: "Terminal and multiplexer",
+        url: 'https://www.superlogical.com/rex',
       },
       {
         name: 'Warp',
@@ -2081,11 +2091,6 @@ const tools = [
     title: 'Healthcare AI',
     section: 'Companies',
     stack: [
-      {
-        name: 'Alterra Labs',
-        description: "AI research for healthcare",
-        url: 'https://www.alterralabs.com/',
-      },
       {
         name: 'Ambience Healthcare',
         description: "Clinical notes and coding",
