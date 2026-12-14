@@ -238,6 +238,11 @@ const tools = [
         url: 'https://www.crusoe.ai/',
       },
       {
+        name: 'Doubleword',
+        description: "Open-weight inference",
+        url: 'https://doubleword.ai/',
+      },
+      {
         name: 'Fireworks AI',
         description: "Training and inference cloud",
         url: 'https://fireworks.ai/',
@@ -387,6 +392,11 @@ const tools = [
         name: 'Protege',
         description: "Licensed training data",
         url: 'https://withprotege.ai/',
+      },
+      {
+        name: 'Refresh',
+        description: "Simulated worlds for agents",
+        url: 'https://www.refresh.dev/',
       },
       {
         name: 'Sail Research',
@@ -667,6 +677,16 @@ const tools = [
     section: 'Tools',
     stack: [
       {
+        name: 'AgentID',
+        description: "Sign-in for AI agents",
+        url: 'https://www.agentid.com/',
+      },
+      {
+        name: 'auth.md',
+        description: "Agent registration protocol",
+        url: 'https://workos.com/auth-md',
+      },
+      {
         name: 'Clerk',
         description: "User authentication",
         url: 'https://clerk.com',
@@ -940,6 +960,11 @@ const tools = [
         url: 'https://factory.com/',
       },
       {
+        name: 'fx',
+        description: "Tiny native coding agent",
+        url: 'https://fx.sh/',
+      },
+      {
         name: 'Harness Cosmos',
         description: "Ticket-to-pull-request coding agent",
         url: 'https://www.harness.io/products/cosmos-software-factory-agent',
@@ -1131,6 +1156,11 @@ const tools = [
         url: 'https://clickhouse.com/',
       },
       {
+        name: 'Contrast',
+        description: "Data warehouse for agents",
+        url: 'https://contrastdb.com/',
+      },
+      {
         name: 'Firebase',
         description: "App backend",
         url: 'https://firebase.google.com/',
@@ -1226,6 +1256,11 @@ const tools = [
         name: 'Picogrid',
         description: "Connects defense sensors",
         url: 'https://picogrid.com/',
+      },
+      {
+        name: 'Rangeview',
+        description: "Defense parts foundry",
+        url: 'https://rangeview.com/',
       },
       {
         name: 'Saronic',
@@ -1490,6 +1525,11 @@ const tools = [
         description: "Catalog of UI components",
         url: 'https://component.gallery/',
       },
+      {
+        name: 'Trajectories',
+        description: "Share agent trajectories",
+        url: 'https://www.trajectories.sh/',
+      },
     ],
   },
   {
@@ -1506,6 +1546,11 @@ const tools = [
         name: 'Pierre Computer Company',
         description: "Infrastructure for machine work",
         url: 'https://pierre.computer/',
+      },
+      {
+        name: 'Superlogical',
+        description: "Multiplexer for all work",
+        url: 'https://www.superlogical.com/',
       },
       {
         name: 'Vercel',
@@ -1859,6 +1904,11 @@ const tools = [
         url: 'https://rogo.com/',
       },
       {
+        name: 'Rowspace',
+        description: "AI for investment firms",
+        url: 'https://www.rowspace.ai/',
+      },
+      {
         name: 'USVC',
         description: "Retail access to venture funds",
         url: 'https://usvc.com/',
@@ -1897,6 +1947,11 @@ const tools = [
     section: 'Tools',
     stack: [
       {
+        name: 'Ora',
+        description: "Makes sites work for agents",
+        url: 'https://ora.ai/',
+      },
+      {
         name: 'Profound',
         description: "Shows up in AI answers",
         url: 'https://www.tryprofound.com/',
@@ -1912,6 +1967,11 @@ const tools = [
     title: 'Guides',
     section: 'Library',
     stack: [
+      {
+        name: 'AgentReady',
+        description: "Open standard for agent readiness",
+        url: 'https://www.agentready.org/',
+      },
       {
         name: 'Clay\'s EA Take-Home',
         description: "Hiring exercise for EAs",
@@ -2011,6 +2071,11 @@ const tools = [
     title: 'Healthcare AI',
     section: 'Companies',
     stack: [
+      {
+        name: 'Alterra Labs',
+        description: "AI research for healthcare",
+        url: 'https://www.alterralabs.com/',
+      },
       {
         name: 'Ambience Healthcare',
         description: "Clinical notes and coding",
@@ -2278,6 +2343,17 @@ const tools = [
         name: 'YouLearn AI',
         description: "Personalized courses",
         url: 'https://www.youlearn.ai/',
+      },
+    ],
+  },
+  {
+    title: 'Insurance',
+    section: 'Companies',
+    stack: [
+      {
+        name: 'Strala',
+        description: "Insurance claims company",
+        url: 'https://strala.ai/',
       },
     ],
   },
@@ -2715,6 +2791,11 @@ const tools = [
     section: 'Library',
     stack: [
       {
+        name: 'Interoperable Context',
+        description: "Open letter on agent context",
+        url: 'https://interoperable-context.org/',
+      },
+      {
         name: 'Naval',
         description: "Naval Ravikant's site",
         url: 'https://nav.al/',
@@ -2952,6 +3033,11 @@ const tools = [
         url: 'https://www.noon.ai/',
       },
       {
+        name: 'Oak Recruiting',
+        description: "Boutique recruiting firm",
+        url: 'https://www.oakrecruiting.com/',
+      },
+      {
         name: 'Paraform',
         description: "Marketplace of recruiters",
         url: 'https://www.paraform.com/',
@@ -3112,6 +3198,11 @@ const tools = [
         name: 'Roadrunner',
         description: "Quotes and approvals",
         url: 'https://roadrunner.ai/',
+      },
+      {
+        name: 'Rox',
+        description: "Revenue agents for sales",
+        url: 'https://www.rox.com/',
       },
       {
         name: 'Simile',
