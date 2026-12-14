@@ -1750,6 +1750,11 @@ const tools = [
         url: 'https://sanalabs.com/',
       },
       {
+        name: 'Sola',
+        description: "Agents that run business processes",
+        url: 'https://www.sola.ai/',
+      },
+      {
         name: 'Speakeasy',
         description: "Governs enterprise AI agents",
         url: 'https://www.speakeasy.com/',
@@ -2018,6 +2023,11 @@ const tools = [
         name: 'Relixir',
         description: "Company behind Rex",
         url: 'https://www.relixir.ai/',
+      },
+      {
+        name: 'Unusual',
+        description: "Consultancy for AI recommendations",
+        url: 'https://www.unusual.ai/',
       },
     ],
   },
