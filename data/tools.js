@@ -445,6 +445,11 @@ const tools = [
         url: 'https://allenai.org/',
       },
       {
+        name: 'All Purpose',
+        description: "AI research and deployment",
+        url: 'https://allpurpose.com/',
+      },
+      {
         name: 'Alterra Labs',
         description: "AI research for healthcare",
         url: 'https://www.alterralabs.com/',
