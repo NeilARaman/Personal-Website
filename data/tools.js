@@ -2428,6 +2428,11 @@ const tools = [
         url: 'https://www.flint.com/',
       },
       {
+        name: 'Goose',
+        description: "Growth agent for online brands",
+        url: 'https://gooseworks.ai/',
+      },
+      {
         name: 'Hightouch',
         description: "Customer data platform",
         url: 'https://hightouch.com/',
@@ -2483,6 +2488,18 @@ const tools = [
         name: 'startups.gallery',
         description: "Daily gallery of startups",
         url: 'https://startups.gallery/',
+      },
+    ],
+  },
+  {
+    title: 'Marketing',
+    id: 'companies-marketing',
+    section: 'Companies',
+    stack: [
+      {
+        name: 'GooseWorks',
+        description: "Company behind Goose",
+        url: 'https://gooseworks.ai/about',
       },
     ],
   },
@@ -3183,11 +3200,6 @@ const tools = [
         name: 'Day.ai',
         description: "Context graph for go-to-market",
         url: 'https://day.ai/',
-      },
-      {
-        name: 'GTM Goose Skills Library',
-        description: "Skills for sales agents",
-        url: 'https://skills.gooseworks.ai/',
       },
       {
         name: 'Harmonic',
