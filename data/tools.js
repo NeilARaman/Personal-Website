@@ -145,6 +145,11 @@ const tools = [
         url: 'https://quickbooks.intuit.com/',
       },
       {
+        name: 'Stuut',
+        description: "Order-to-cash coworker",
+        url: 'https://www.stuut.ai/',
+      },
+      {
         name: 'Synthetic',
         description: "Bookkeeping agent for startups",
         url: 'https://synthetic.ai/',
@@ -357,6 +362,11 @@ const tools = [
         name: 'Inferact',
         description: "Faster LLM inference",
         url: 'https://inferact.ai/',
+      },
+      {
+        name: 'Infragrid',
+        description: "Data and evals for labs",
+        url: 'https://infragrid.ai/',
       },
       {
         name: 'Labelbox',
@@ -634,6 +644,11 @@ const tools = [
         name: 'Core',
         description: "On-device personal AI computer",
         url: 'https://ghost.ai/',
+      },
+      {
+        name: 'Darwin',
+        description: "Find and run agents",
+        url: 'https://darwin.so/',
       },
       {
         name: 'Fyxer AI',
@@ -1000,6 +1015,11 @@ const tools = [
         url: 'https://paradev.com/',
       },
       {
+        name: 'Replit',
+        description: "Builds apps from prompts",
+        url: 'https://replit.com/',
+      },
+      {
         name: 'Rex',
         description: "Terminal and multiplexer",
         url: 'https://www.superlogical.com/rex',
@@ -1050,6 +1070,11 @@ const tools = [
         name: 'HubSpot',
         description: "CRM and marketing",
         url: 'https://www.hubspot.com/',
+      },
+      {
+        name: 'Lightfield',
+        description: "AI-native CRM",
+        url: 'https://lightfield.com/',
       },
       {
         name: 'Monaco',
@@ -1154,6 +1179,11 @@ const tools = [
         description: "Extracts data from the web",
         url: 'https://www.riveterhq.com/',
       },
+      {
+        name: 'Spade',
+        description: "Enriches transaction data",
+        url: 'https://www.spade.com/',
+      },
     ],
   },
   {
@@ -1241,6 +1271,11 @@ const tools = [
         name: 'Dominion',
         description: "Arctic defense systems",
         url: 'https://www.defendthedominion.com/',
+      },
+      {
+        name: 'Hadrian',
+        description: "Automated defense factories",
+        url: 'https://www.hadrian.co/',
       },
       {
         name: 'Mach Industries',
@@ -2122,6 +2157,16 @@ const tools = [
         url: 'https://www.foresighthealth.ai/',
       },
       {
+        name: 'General Magic',
+        description: "AI products for small businesses",
+        url: 'https://www.generalmagic.ai/',
+      },
+      {
+        name: 'General Medicine',
+        description: "Everyday healthcare store",
+        url: 'https://generalmedicine.co/',
+      },
+      {
         name: 'Heidi Health',
         description: "Writes clinical notes from visits",
         url: 'https://www.heidihealth.com/en-us',
@@ -2206,6 +2251,11 @@ const tools = [
         name: 'Rippling',
         description: "HR, IT, and payroll",
         url: 'https://www.rippling.com/',
+      },
+      {
+        name: 'Thatch',
+        description: "Employee-chosen health benefits",
+        url: 'https://thatch.com/',
       },
       {
         name: 'Warp',
@@ -2366,6 +2416,11 @@ const tools = [
     section: 'Companies',
     stack: [
       {
+        name: 'Harper',
+        description: "Business insurance brokerage",
+        url: 'https://www.harperinsure.com/',
+      },
+      {
         name: 'Strala',
         description: "Insurance claims company",
         url: 'https://strala.ai/',
@@ -2405,6 +2460,17 @@ const tools = [
         name: 'The Protocole',
         description: "Prescribed peptides",
         url: 'https://theprotocole.com/',
+      },
+    ],
+  },
+  {
+    title: 'Life Sciences',
+    section: 'Tools',
+    stack: [
+      {
+        name: 'Benchling',
+        description: "R&D software for biotech",
+        url: 'https://www.benchling.com/',
       },
     ],
   },
@@ -3183,6 +3249,11 @@ const tools = [
         name: 'Day.ai',
         description: "Context graph for go-to-market",
         url: 'https://day.ai/',
+      },
+      {
+        name: 'Forgepoint',
+        description: "AI sales for manufacturers",
+        url: 'https://forgepoint.ai/',
       },
       {
         name: 'GTM Goose Skills Library',
