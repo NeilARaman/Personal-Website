@@ -500,6 +500,11 @@ const tools = [
         url: 'https://flappingairplanes.com/',
       },
       {
+        name: 'General Intuition',
+        description: "World models for action",
+        url: 'https://www.generalintuition.com/',
+      },
+      {
         name: 'Gimlet Labs',
         description: "Infrastructure for running AI",
         url: 'https://gimletlabs.ai/',
@@ -1231,6 +1236,11 @@ const tools = [
         url: 'https://redis.io/',
       },
       {
+        name: 'Spiral',
+        description: "Lakehouse for training data",
+        url: 'https://spiraldb.com/',
+      },
+      {
         name: 'Supabase',
         description: "Open-source app backend",
         url: 'https://supabase.com/',
@@ -1820,6 +1830,11 @@ const tools = [
     title: 'Enterprise Software',
     section: 'Companies',
     stack: [
+      {
+        name: 'Percepta',
+        description: "AI transformation for enterprises",
+        url: 'https://www.percepta.ai/',
+      },
       {
         name: 'Workday',
         description: "Enterprise software for work",
@@ -2603,6 +2618,11 @@ const tools = [
         name: 'Iterating Inc.',
         description: "Water system modeling tools",
         url: 'https://iterating.ca/',
+      },
+      {
+        name: 'Vertical',
+        description: "Autonomous engineering agent",
+        url: 'https://buildvertical.ai/',
       },
     ],
   },
