@@ -620,6 +620,11 @@ const tools = [
         url: 'https://softmax.com/',
       },
       {
+        name: 'SpaceX Super Intelligence',
+        description: "Frontier AI models",
+        url: 'https://spacexsi.com/',
+      },
+      {
         name: 'Standard Intelligence',
         description: "Models that use computers",
         url: 'https://si.inc/',
@@ -970,11 +975,6 @@ const tools = [
         url: 'https://www.cubic.dev/',
       },
       {
-        name: 'Cursor',
-        description: "AI code editor",
-        url: 'https://cursor.com',
-      },
-      {
         name: 'Detail',
         description: "Finds bugs in your codebase",
         url: 'https://detail.dev/',
@@ -993,6 +993,11 @@ const tools = [
         name: 'fx',
         description: "Tiny native coding agent",
         url: 'https://fx.sh/',
+      },
+      {
+        name: 'Grok Build',
+        description: "AI coding agents",
+        url: 'https://grok.com/product/build',
       },
       {
         name: 'Harness Cosmos',
