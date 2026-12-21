@@ -216,11 +216,6 @@ const tools = [
         description: "Face-swap and avatar apps",
         url: 'https://reface.ai/',
       },
-      {
-        name: 'Reve',
-        description: "AI image generation",
-        url: 'https://app.reve.com/',
-      },
     ],
   },
   {
@@ -1162,7 +1157,7 @@ const tools = [
       {
         name: 'Ario',
         description: "Turns competitor data into your own",
-        url: 'https://heyario.com/',
+        url: 'https://ariodata.com/',
       },
       {
         name: 'Conway',
@@ -2643,7 +2638,7 @@ const tools = [
       {
         name: 'foam',
         description: "Finds production errors",
-        url: 'https://foam.ai/',
+        url: 'https://www.foam.ai/',
       },
       {
         name: 'incident.io',
