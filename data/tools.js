@@ -66,7 +66,7 @@ const tools = [
       {
         name: 'Palantir Fellowship',
         description: "Startup fellowship",
-        url: 'https://palantir.events/startup-fellowship',
+        url: 'https://www.palantir.com/offerings/palantir-for-builders/startups/',
       },
       {
         name: 'PearX',
@@ -215,11 +215,6 @@ const tools = [
         name: 'Reface',
         description: "Face-swap and avatar apps",
         url: 'https://reface.ai/',
-      },
-      {
-        name: 'Reve',
-        description: "AI image generation",
-        url: 'https://app.reve.com/',
       },
     ],
   },
@@ -1162,7 +1157,7 @@ const tools = [
       {
         name: 'Ario',
         description: "Turns competitor data into your own",
-        url: 'https://heyario.com/',
+        url: 'https://ariodata.com/',
       },
       {
         name: 'Conway',
@@ -2643,7 +2638,7 @@ const tools = [
       {
         name: 'foam',
         description: "Finds production errors",
-        url: 'https://foam.ai/',
+        url: 'https://www.foam.ai/',
       },
       {
         name: 'incident.io',
@@ -3202,6 +3197,11 @@ const tools = [
         url: 'https://www.genesis.ai/',
       },
       {
+        name: 'Memories.ai',
+        description: "Video data for robot training",
+        url: 'https://memories.ai/',
+      },
+      {
         name: 'Mind Robotics',
         description: "Robots for factories",
         url: 'https://www.mindrobotics.com/',
@@ -3444,11 +3444,6 @@ const tools = [
         name: 'Descript',
         description: "Edit video like a document",
         url: 'https://www.descript.com/',
-      },
-      {
-        name: 'Memories.ai',
-        description: "Search inside videos",
-        url: 'https://memories.ai/',
       },
       {
         name: 'Overlap',
