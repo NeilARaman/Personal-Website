@@ -565,6 +565,11 @@ const tools = [
         url: 'https://ndea.com/',
       },
       {
+        name: 'NeoCognition',
+        description: "Specialized agents research",
+        url: 'https://neocognition.io/',
+      },
+      {
         name: 'Nous Research',
         description: "Open AI models and agents",
         url: 'https://nousresearch.com/',
