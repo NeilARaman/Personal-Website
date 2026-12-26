@@ -535,11 +535,6 @@ const tools = [
         url: 'https://labs.google/',
       },
       {
-        name: 'Lica',
-        description: "Design AI research and benchmarks",
-        url: 'https://lica.world/',
-      },
-      {
         name: 'Lila Sciences',
         description: "AI scientists and labs",
         url: 'https://www.lila.ai/',
